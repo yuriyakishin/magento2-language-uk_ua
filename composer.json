@@ -1,0 +1,36 @@
+{
+    "name": "yu-dev/language-uk_ua",
+    "description": "Ukrainian (uk_UA) language pack for Magento 2: complete storefront translation with a consistent glossary.",
+    "type": "magento2-language",
+    "keywords": [
+        "magento",
+        "magento2",
+        "language",
+        "translation",
+        "uk_UA",
+        "ukrainian",
+        "ukraine"
+    ],
+    "authors": [
+        {
+            "name": "Yuriy Akishin",
+            "email": "yuriy.akishin@gmail.com",
+            "homepage": "https://github.com/yuriyakishin"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/yuriyakishin/magento2-language-uk_ua/issues",
+        "source": "https://github.com/yuriyakishin/magento2-language-uk_ua"
+    },
+    "require": {
+        "magento/framework": "*"
+    },
+    "license": [
+        "AFL-3.0"
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ]
+    }
+}
