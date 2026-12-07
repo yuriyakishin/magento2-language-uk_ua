@@ -58,4 +58,7 @@ Yuriy Akishin:
 
 ## Ліцензія
 
-[AFL-3.0](LICENSE.txt), як і в спільнотного перекладу, на якому базується пакет.
+[MIT](LICENSE).
+
+Переклади, взяті зі спільнотного пакета `community-engineering/language-uk_ua`, поширюються
+на умовах [AFL-3.0](LICENSE_AFL.txt), під якою їх опубліковано.
